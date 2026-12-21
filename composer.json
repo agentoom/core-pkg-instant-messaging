@@ -15,7 +15,7 @@
         "php": "^8.2",
         "agentoom/core-main": "*@dev",
         "laravel/framework": "^13.0",
-        "laravel/ai": "^0.7.0"
+        "laravel/ai": "^1.6"
     },
     "extra": {
         "laravel": {
